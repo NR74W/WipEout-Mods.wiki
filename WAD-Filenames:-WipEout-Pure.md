@@ -2,6 +2,21 @@
 
 ## Data.wad - *243 834 752* bytes - *841* files
 ```
+Entry #030 - Data\ClassicsNS\04_Mandrashee\envmandrashee.bnk
+Entry #031 - Data\ClassicsNS\04_Mandrashee\TrackStartup.xml
+Entry #032 - Data\ClassicsNS\04_Mandrashee\track.vex
+Entry #033 - Data\ClassicsNS\04_Mandrashee\stats.xml
+Entry #035 - Data\ClassicsNS\04_Mandrashee\screen_tt.xml
+Entry #036 - Data\ClassicsNS\04_Mandrashee\screen.xml
+Entry #040 - Data\ClassicsNS\03_Manor_Top\envmanortop.bnk
+Entry #041 - Data\ClassicsNS\03_Manor_Top\TrackStartup.xml
+Entry #042 - Data\ClassicsNS\03_Manor_Top\track.vex
+Entry #050 - Data\ClassicsNS\02_Sagarmartha\envsagarmartha.bnk
+Entry #051 - Data\ClassicsNS\02_Sagarmartha\TrackStartup.xml
+Entry #052 - Data\ClassicsNS\02_Sagarmartha\track.vex
+Entry #060 - Data\ClassicsNS\01_Karbonis\envkarbonis.bnk
+Entry #061 - Data\ClassicsNS\01_Karbonis\TrackStartup.xml
+Entry #062 - Data\ClassicsNS\01_Karbonis\track.vex
 Entry #278 - Data\Music\RennieRoxiller\music.at3
 Entry #280 - Data\Music\MingFS\music.at3
 Entry #283 - Data\Music\Tiesto\music.at3
@@ -25,15 +40,55 @@ Entry #419 - Data\Plugins\PI011\Definition.xml
 Entry #420 - Data\Plugins\PI010\Definition.xml
 Entry #421 - Data\Plugins\PI009\Definition.xml
 Entry #422 - Data\Plugins\PI008\Definition.xml
+Entry #607 - Data\Zone\04_Zone\envsyncopia.bnk
+Entry #608 - Data\Zone\04_Zone\TrackStartup.xml
+Entry #609 - Data\Zone\04_Zone\track.vex
+Entry #610 - Data\Zone\04_Zone\stats.xml
+Entry #611 - Data\Zone\04_Zone\screen_z.xml
+Entry #615 - Data\Zone\03_Zone\envcoridon.bnk
+Entry #616 - Data\Zone\03_Zone\TrackStartup.xml
+Entry #617 - Data\Zone\03_Zone\track.vex
+Entry #618 - Data\Zone\03_Zone\stats.xml
+Entry #619 - Data\Zone\03_Zone\screen_z.xml
+Entry #623 - Data\Zone\02_Zone\envmallavol.bnk
+Entry #624 - Data\Zone\02_Zone\TrackStartup.xml
+Entry #627 - Data\Zone\02_Zone\track.vex
+Entry #631 - Data\Zone\01_Zone\envprotozo.bnk
+Entry #632 - Data\Zone\01_Zone\TrackStartup.xml
+Entry #633 - Data\Zone\01_Zone\track.vex
+Entry #761 - Data\Environments\12_Sol_2\envsol.bnk
+Entry #762 - Data\Environments\12_Sol_2\TrackStartup.xml
+Entry #763 - Data\Environments\12_Sol_2\track.vex
+Entry #771 - Data\Environments\10_Sebenco_Climb\envsebencoclimb.bnk
+Entry #772 - Data\Environments\10_Sebenco_Climb\track.vex
+Entry #773 - Data\Environments\10_Sebenco_Climb\TrackStartup.xml
+Entry #781 - Data\Environments\09_Citta_Nuova_V\envcittanuova.bnk
+Entry #782 - Data\Environments\09_Citta_Nuova_V\TrackStartup.xml
+Entry #783 - Data\Environments\09_Citta_Nuova_V\track.vex
+Entry #791 - Data\Environments\08_Sinucit\envsinucit.bnk
+Entry #792 - Data\Environments\08_Sinucit\TrackStartup.xml
+Entry #793 - Data\Environments\08_Sinucit\track.vex
+Entry #801 - Data\Environments\07_Blue_Ridge\envblueridge.bnk
+Entry #802 - Data\Environments\07_Blue_Ridge\TrackStartup.xml
+Entry #803 - Data\Environments\07_Blue_Ridge\track.vex
+Entry #811 - Data\Environments\04_Chenghou_Project\envchenghou.bnk
+Entry #812 - Data\Environments\04_Chenghou_Project\TrackStartup.xml
+Entry #813 - Data\Environments\04_Chenghou_Project\track.vex
+Entry #821 - Data\Environments\03_Modesto_Heights\envmodesto.bnk
+Entry #822 - Data\Environments\03_Modesto_Heights\TrackStartup.xml
+Entry #823 - Data\Environments\03_Modesto_Heights\track.vex
+Entry #831 - Data\Environments\01_Vineta_K\envvinetta.bnk
+Entry #832 - Data\Environments\01_Vineta_K\TrackStartup.xml
+Entry #833 - Data\Environments\01_Vineta_K\track.vex
 ```
 
 ## FE.wad - *2 699 904* bytes - *158* files
 ```
-Entry #000 - Data\Plugins\PI001\GUI\ .xml
+Entry #000 - Data\Plugins\PI001\Definition.xml
 Entry #005 - Data\Plugins\PI001\GUI\InGame_Definition.xml
-Entry #013 - Data\Plugins\PI001\GUI\ .xml
-Entry #015 - Data\Plugins\PI001\GUI\ .xml
-Entry #018 - Data\Plugins\PI001\GUI\ .xml
+Entry #013 - Data\Plugins\PI001\GUI\Selection_Definition.xml
+Entry #015 - Data\Plugins\PI001\GUI\StartProfile_Definition.xml
+Entry #018 - Data\Plugins\PI001\GUI\Skin.xml
 Entry #023 - Data\Plugins\PI000\Definition.xml
 Entry #065 - Data\XML\handlingstats.xml
 Entry #066 - Data\XML\Arcade_HUD.xml
@@ -104,4 +159,87 @@ Entry #185 - Data\Environments\03_Modesto_Heights\screen_tt.xml
 Entry #189 - Data\Environments\01_Vineta_K\stats.xml
 Entry #190 - Data\Environments\01_Vineta_K\screen.xml
 Entry #191 - Data\Environments\01_Vineta_K\screen_tt.xml
+```
+
+# Downloadable contents (Europe) - *UCES-00001*
+
+## PI.WAD / Classic Pack 1 - *6 134 784* bytes (Encrypted) - *96* files
+```
+Entry | Name CRC32 | Offset     | Size    | Compressed  | Filename
+
+59      0x9d521030   0x00041b80   165       -             Data\Classics\06_Odessa_Keys\TrackStartup.xml
+68      0x6e89af57   0x00047280   161       -             Data\Classics\05_Altima_VII\TrackStartup.xml
+69      0x9dbddb06   0x00047380   5742576   1994446 [1]   Data\Classics\05_Altima_VII\track.vex
+70      0x238f9b8e   0x0022e280   19664     15604 [1]     Data\Classics\05_Altima_VII\envaltima.bnk
+71      0x02ded957   0x00231f80   4675824   1670057 [1]   Data\Classics\06_Odessa_Keys\track.vex
+72      0xa3ffbc00   0x003c9b80   50032     39203 [1]     Data\Classics\06_Odessa_Keys\envodessakeys.bnk
+```
+
+## PI.WAD / Classic Pack 2 - *8 974 976* bytes (Encrypted) - *100* files
+```
+Entry | Name CRC32 | Offset     | Size    | Compressed  | Filename
+
+58      0x3bb09831   0x00041e80   166       -             Data\Classics\07_Porto_Kora\TrackStartup.xml
+67      0xde234720   0x00047280   165       -             Data\Classics\08_Vohl_Square\TrackStartup.xml
+68      0x7e5cd14b   0x00047380   4976832   1738489 [1]   Data\Classics\07_Porto_Kora\track.vex
+69      0x90c0ee78   0x001efa80   204720    166990 [1]    Data\Classics\07_Porto_Kora\envportokora.bnk
+70      0x262f4d79   0x00218700   4427680   1521019 [1]   Data\Classics\08_Vohl_Square\track.vex
+71      0x865e47c5   0x0038bc80   157704    130607 [1]    Data\Classics\08_Vohl_Square\envvohlsquare.bnk
+```
+
+## PI.WAD / Delta Pack - *12 820 096* bytes (Encrypted) - *216* files
+```
+Entry | Name CRC32 | Offset     | Size    | Compressed  | Filename
+
+121     0x3134564f   0x0008c700   643       317 [1]       Data\Environments\BrandedTracks\Puma_Iridia\TrackStartup.xml
+130     0x4e2a4256   0x00091300   541       304 [1]       Data\Environments\BrandedTracks\Puma_Anulpha_Pass\TrackStartup.xml
+139     0x712564c1   0x00096c80   513       277 [1]       Data\Environments\BrandedTracks\Puma_Koltiwa\TrackStartup.xml
+148     0x0e38cda7   0x0009be80   696       322 [1]       Data\Environments\BrandedTracks\Puma_Khara_Descent\TrackStartup.xml
+200     0xe5e3d104   0x00512d00   5351376   1639597 [1]   Data\Environments\BrandedTracks\Puma_Koltiwa\track.vex
+201     0x310af21c   0x006a3200   138176    114415 [1]    Data\Environments\BrandedTracks\Puma_Koltiwa\envkoltiwa.bnk
+202     0xa13475ad   0x006bf100   5461616   1728457 [1]   Data\Environments\BrandedTracks\Puma_Khara_Descent\track.vex
+203     0x5b6cc5d3   0x00865100   156304    128060 [1]    Data\Environments\BrandedTracks\Puma_Khara_Descent\envkharadescent.bnk
+204     0x21370066   0x00884580   5302928   1736793 [1]   Data\Environments\BrandedTracks\Puma_Iridia\track.vex
+205     0xf0e3e701   0x00a2c600   146552    120652 [1]    Data\Environments\BrandedTracks\Puma_Iridia\enviridia.bnk
+206     0xa13274bb   0x00a49d80   5118544   1755412 [1]   Data\Environments\BrandedTracks\Puma_Anulpha_Pass\track.vex
+207     0xbe535ab4   0x00bf6700   254784    210833 [1]    Data\Environments\BrandedTracks\Puma_Anulpha_Pass\envanulphapass.bnk
+```
+
+## PI.WAD / Gamma Pack - *13 717 376* bytes (Encrypted) - *192* files
+```
+Entry | Name CRC32 | Offset     | Size    | Compressed  | Filename
+
+100     0xeea9827d   0x00087f80   733       304 [1]       Data\Environments\06_Staten_Park\TrackStartup.xml
+109     0xe1b56987   0x0008c980   627       327 [1]       Data\Environments\05_Ubermall\TrackStartup.xml
+118     0x29d81cfd   0x00093080   613       294 [1]       Data\Environments\02_Exostra_Run\TrackStartup.xml
+127     0x872bfcb4   0x00097f80   540       274 [1]       Data\Environments\11_Sebenco_Peak\TrackStartup.xml
+128     0xb751de1f   0x00098100   5259888   1838343 [1]   Data\Environments\06_Staten_Park\track.vex
+129     0x635c4448   0x00258e80   327312    272780 [1]    Data\Environments\06_Staten_Park\envstatenpark.bnk
+130     0x82fb0625   0x0029b880   6431152   2019370 [1]   Data\Environments\05_Ubermall\track.vex
+131     0x29b6a217   0x00488900   362088    300728 [1]    Data\Environments\05_Ubermall\envubermall.bnk
+132     0xcb650c84   0x004d2000   6039408   2172535 [1]   Data\Environments\02_Exostra_Run\track.vex
+133     0xfbb9edd7   0x006e4680   413032    343316 [1]    Data\Environments\02_Exostra_Run\envexostrarun.bnk
+134     0x92243dcb   0x00738400   6184224   2164451 [1]   Data\Environments\11_Sebenco_Peak\track.vex
+135     0x2fa08718   0x00948b00   310440    256558 [1]    Data\Environments\11_Sebenco_Peak\envsebencopeak.bnk
+```
+
+## PI.WAD / Omega Pack - *16 692 992* bytes (Encrypted) - *147* files
+```
+Entry | Name CRC32 | Offset     | Size    | Compressed  | Filename
+
+63      0x54bccdc9   0x00035880   430       290 [1]       Data\Environments\18_JonBurgerman\TrackStartup.xml
+72      0xaacef5f0   0x0003b480   413       285 [1]       Data\Environments\19_MarkJames\TrackStartup.xml
+81      0x1b88bca4   0x00040a80   417       288 [1]       Data\Environments\20_NeilMcFarland\TrackStartup.xml
+90      0xcbd206aa   0x00047600   203       -             Data\Environments\21_123Klan\TrackStartup.xml
+91      0xa3680527   0x00047700   12704     2820 [1]      Data\Environments\18_JonBurgerman\burgerface.vex
+92      0xcfac573a   0x00048280   5258048   1712227 [1]   Data\Environments\18_JonBurgerman\track.vex
+93      0x6776c134   0x001ea300   421808    348781 [1]    Data\Environments\18_JonBurgerman\envburgerman.bnk
+94      0x76a9fd41   0x0023f580   4389760   1607588 [1]   Data\Environments\19_MarkJames\track.vex
+95      0x10674f6a   0x003c7d80   4387984   1606055 [1]   Data\Environments\19_MarkJames\(???).vex
+96      0x4a84fa79   0x0054ff80   62016     19678 [1]     Data\Environments\19_MarkJames\tv_animation.vex
+97      0xd06bb188   0x00554c80   386704    321008 [1]    Data\Environments\19_MarkJames\envjames.bnk
+98      0x57408a92   0x005a3280   5646880   1716743 [1]   Data\Environments\20_NeilMcFarland\track.vex
+99      0x22f026df   0x00746500   397096    329614 [1]    Data\Environments\20_NeilMcFarland\envMcFarland.bnk
+100     0x7cb30acb   0x00796d00   5240688   1497595 [1]   Data\Environments\21_123Klan\track.vex
+101     0xbc49d0e5   0x00904700   329064    270602 [1]    Data\Environments\21_123Klan\env123klan.bnk
 ```
