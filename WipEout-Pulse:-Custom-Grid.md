@@ -2,10 +2,10 @@ The custom grids of WipEout Pulse are simple XML files and use the same format a
 To edit a custom grid save file (GRID.BIN), it must be decrypted using PPSSPP with the _EncryptSave_ setting set to **False** in `ppsspp.ini` and saved in game afterwards.  
 It is recommended to re-enable the _EncryptSave_ setting after editing the grids, as the PSP can only read encrypted saves.
 
-## Grid diagram :
+## Grid diagram
 ![Diagram](https://user-images.githubusercontent.com/62298614/100485090-17431c80-30ff-11eb-8381-3a3c0a2d288b.png)
 
-## Cell template :
+## Cell template
 ```
   <PI_Cell name="%s_%d_%d">
      <Values track="%s" mode="%s" class="%s" Weapons="%s" Locked="%s" damage="%s" AICount="%d" skill="0" laps="%d" ship="None" ShipChoice="Yes"></Values>
@@ -17,7 +17,7 @@ It is recommended to re-enable the _EncryptSave_ setting after editing the grids
   </PI_Cell>
 ```
 
-## Details of each variable :
+## Details of each variable
 
 ### PI Cell
 `name` : The grid's name, up to 15 characters (officially 10).  
