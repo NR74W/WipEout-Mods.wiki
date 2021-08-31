@@ -4,84 +4,183 @@
 ```
 Entry | Name CRC32 | Offset     | Size    | Filename
 
-30                                          Data\ClassicsNS\04_Mandrashee\envmandrashee.bnk
-31                                          Data\ClassicsNS\04_Mandrashee\TrackStartup.xml
-32                                          Data\ClassicsNS\04_Mandrashee\track.vex
-33                                          Data\ClassicsNS\04_Mandrashee\stats.xml
-35                                          Data\ClassicsNS\04_Mandrashee\screen_tt.xml
-36                                          Data\ClassicsNS\04_Mandrashee\screen.xml
-40                                          Data\ClassicsNS\03_Manor_Top\envmanortop.bnk
-41                                          Data\ClassicsNS\03_Manor_Top\TrackStartup.xml
-42                                          Data\ClassicsNS\03_Manor_Top\track.vex
-50                                          Data\ClassicsNS\02_Sagarmartha\envsagarmartha.bnk
-51                                          Data\ClassicsNS\02_Sagarmartha\TrackStartup.xml
-52                                          Data\ClassicsNS\02_Sagarmartha\track.vex
-60                                          Data\ClassicsNS\01_Karbonis\envkarbonis.bnk
-61                                          Data\ClassicsNS\01_Karbonis\TrackStartup.xml
-62                                          Data\ClassicsNS\01_Karbonis\track.vex
-278                                         Data\Music\RennieRoxiller\music.at3
-280                                         Data\Music\MingFS\music.at3
-283                                         Data\Music\Tiesto\music.at3
-286                                         Data\Music\Tayo\music.at3
-289                                         Data\Music\StantonWarriors\music.at3
-292                                         Data\Music\ShyFX\music.at3
-296                                         Data\Music\Plumps\music.at3
-298                                         Data\Music\Photek\music.at3
-301                                         Data\Music\PaulHartnoll\music.at3
-304                                         Data\Music\LFO\music.at3
-307                                         Data\Music\JayTripwire\music.at3
-310                                         Data\Music\FreqNasty\music.at3
-313                                         Data\Music\EliteForce\music.at3
-316                                         Data\Music\DrumAttics\music.at3
-319                                         Data\Music\Cosmos\music.at3
-322                                         Data\Music\ColdStorage\music.at3
-325                                         Data\Music\AphexTwin\music.at3
-328                                         Data\Music\Themroc\music.at3
-331                                         Data\Music\Friendly\music.at3
-419                                         Data\Plugins\PI011\Definition.xml
-420                                         Data\Plugins\PI010\Definition.xml
-421                                         Data\Plugins\PI009\Definition.xml
-422                                         Data\Plugins\PI008\Definition.xml
-607                                         Data\Zone\04_Zone\envsyncopia.bnk
-608                                         Data\Zone\04_Zone\TrackStartup.xml
-609                                         Data\Zone\04_Zone\track.vex
-610                                         Data\Zone\04_Zone\stats.xml
-611                                         Data\Zone\04_Zone\screen_z.xml
-615                                         Data\Zone\03_Zone\envcoridon.bnk
-616                                         Data\Zone\03_Zone\TrackStartup.xml
-617                                         Data\Zone\03_Zone\track.vex
-618                                         Data\Zone\03_Zone\stats.xml
-619                                         Data\Zone\03_Zone\screen_z.xml
-623                                         Data\Zone\02_Zone\envmallavol.bnk
-624                                         Data\Zone\02_Zone\TrackStartup.xml
-627                                         Data\Zone\02_Zone\track.vex
-631                                         Data\Zone\01_Zone\envprotozo.bnk
-632                                         Data\Zone\01_Zone\TrackStartup.xml
-633                                         Data\Zone\01_Zone\track.vex
-761                                         Data\Environments\12_Sol_2\envsol.bnk
-762                                         Data\Environments\12_Sol_2\TrackStartup.xml
-763                                         Data\Environments\12_Sol_2\track.vex
-771                                         Data\Environments\10_Sebenco_Climb\envsebencoclimb.bnk
-772                                         Data\Environments\10_Sebenco_Climb\track.vex
-773                                         Data\Environments\10_Sebenco_Climb\TrackStartup.xml
-781                                         Data\Environments\09_Citta_Nuova_V\envcittanuova.bnk
-782                                         Data\Environments\09_Citta_Nuova_V\TrackStartup.xml
-783                                         Data\Environments\09_Citta_Nuova_V\track.vex
-791                                         Data\Environments\08_Sinucit\envsinucit.bnk
-792                                         Data\Environments\08_Sinucit\TrackStartup.xml
-793                                         Data\Environments\08_Sinucit\track.vex
-801                                         Data\Environments\07_Blue_Ridge\envblueridge.bnk
-802                                         Data\Environments\07_Blue_Ridge\TrackStartup.xml
-803                                         Data\Environments\07_Blue_Ridge\track.vex
-811                                         Data\Environments\04_Chenghou_Project\envchenghou.bnk
-812                                         Data\Environments\04_Chenghou_Project\TrackStartup.xml
-813                                         Data\Environments\04_Chenghou_Project\track.vex
-821                                         Data\Environments\03_Modesto_Heights\envmodesto.bnk
-822                                         Data\Environments\03_Modesto_Heights\TrackStartup.xml
-823                                         Data\Environments\03_Modesto_Heights\track.vex
-831                                         Data\Environments\01_Vineta_K\envvinetta.bnk
-832                                         Data\Environments\01_Vineta_K\TrackStartup.xml
-833                                         Data\Environments\01_Vineta_K\track.vex
+30                                29920     Data\ClassicsNS\04_Mandrashee\envmandrashee.bnk
+31                                165       Data\ClassicsNS\04_Mandrashee\TrackStartup.xml
+32                                3417408   Data\ClassicsNS\04_Mandrashee\track.vex
+33                                449       Data\ClassicsNS\04_Mandrashee\stats.xml
+35                                4478      Data\ClassicsNS\04_Mandrashee\screen_tt.xml
+36                                3794      Data\ClassicsNS\04_Mandrashee\screen.xml
+40                                17840     Data\ClassicsNS\03_Manor_Top\envmanortop.bnk
+41                                163       Data\ClassicsNS\03_Manor_Top\TrackStartup.xml
+42                                3413136   Data\ClassicsNS\03_Manor_Top\track.vex
+50                                18208     Data\ClassicsNS\02_Sagarmartha\envsagarmartha.bnk
+51                                166       Data\ClassicsNS\02_Sagarmartha\TrackStartup.xml
+52                                3195520   Data\ClassicsNS\02_Sagarmartha\track.vex
+60                                29616     Data\ClassicsNS\01_Karbonis\envkarbonis.bnk
+61                                163       Data\ClassicsNS\01_Karbonis\TrackStartup.xml
+62                                2388576   Data\ClassicsNS\01_Karbonis\track.vex
+277                               33808     Data\Music\RennieRoxiller\album.mip
+278                               2628736   Data\Music\RennieRoxiller\music.at3
+279                               823       Data\Music\RennieRoxiller\screen.xml
+280                               2577776   Data\Music\MingFS\music.at3
+281                               33808     Data\Music\MingFS\album.mip
+282                               812       Data\Music\MingFS\screen.xml
+283                               2544176   Data\Music\Tiesto\music.at3
+284                               33808     Data\Music\Tiesto\album.mip
+285                               804       Data\Music\Tiesto\screen.xml
+286                               2475856   Data\Music\Tayo\music.at3
+287                               33808     Data\Music\Tayo\album.mip
+288                               807       Data\Music\Tayo\screen.xml
+289                               2713856   Data\Music\StantonWarriors\music.at3
+290                               33808     Data\Music\StantonWarriors\album.mip
+291                               812       Data\Music\StantonWarriors\screen.xml
+292                               2661776   Data\Music\ShyFX\music.at3
+293                               33808     Data\Music\ShyFX\album.mip
+294                               802       Data\Music\ShyFX\screen.xml
+295                               33808     Data\Music\Plumps\album.mip
+296                               2512256   Data\Music\Plumps\music.at3
+297                               807       Data\Music\Plumps\screen.xml
+298                               2643296   Data\Music\Photek\music.at3
+299                               33808     Data\Music\Photek\album.mip
+300                               800       Data\Music\Photek\screen.xml
+301                               2642176   Data\Music\PaulHartnoll\music.at3
+302                               33808     Data\Music\PaulHartnoll\album.mip
+303                               795       Data\Music\PaulHartnoll\screen.xml
+304                               2762016   Data\Music\LFO\music.at3
+305                               33808     Data\Music\LFO\album.mip
+306                               788       Data\Music\LFO\screen.xml
+307                               2531296   Data\Music\JayTripwire\music.at3
+308                               33808     Data\Music\JayTripwire\album.mip
+309                               799       Data\Music\JayTripwire\screen.xml
+310                               2582256   Data\Music\FreqNasty\music.at3
+311                               33808     Data\Music\FreqNasty\album.mip
+312                               802       Data\Music\FreqNasty\screen.xml
+313                               2580016   Data\Music\EliteForce\music.at3
+314                               33808     Data\Music\EliteForce\album.mip
+315                               791       Data\Music\EliteForce\screen.xml
+316                               2600736   Data\Music\DrumAttics\music.at3
+317                               33808     Data\Music\DrumAttics\album.mip
+318                               817       Data\Music\DrumAttics\screen.xml
+319                               2748576   Data\Music\Cosmos\music.at3
+320                               33808     Data\Music\Cosmos\album.mip
+321                               782       Data\Music\Cosmos\screen.xml
+322                               3932976   Data\Music\ColdStorage\music.at3
+323                               33808     Data\Music\ColdStorage\album.mip
+324                               811       Data\Music\ColdStorage\screen.xml
+325                               2572176   Data\Music\AphexTwin\music.at3
+326                               33808     Data\Music\AphexTwin\album.mip
+327                               801       Data\Music\AphexTwin\screen.xml
+328                               2627056   Data\Music\Themroc\music.at3
+329                               33808     Data\Music\Themroc\album.mip
+330                               796       Data\Music\Themroc\screen.xml
+331                               2611936   Data\Music\Friendly\music.at3
+332                               33808     Data\Music\Friendly\album.mip
+333                               799       Data\Music\Friendly\screen.xml
+334                               871524    Data\Music\EliteForceGS\music.at3
+335                               33808     Data\Music\EliteForceGS\album.mip
+336                               793       Data\Music\EliteForceGS\screen.xml
+337                               413408    Data\Billboards\logo.vex
+338                               10784     Data\Billboards\cone.vex
+339                               15712     Data\Billboards\cube.vex
+340                               93264     Data\Billboards\cylinder.vex
+341                               89312     Data\Billboards\darts.vex
+342                               90944     Data\Billboards\kitty.vex
+343                               72576     Data\Billboards\torus.vex
+344                               157520    Data\Billboards\(???).vex
+345                               23024     Data\Billboards\MusicLicensed\portrait01.vex
+346                               23920     Data\Billboards\MusicLicensed\colour_landscape01.vex
+347                               29184     Data\Billboards\MusicLicensed\landscape02.vex
+348                               29184     Data\Billboards\MusicLicensed\landscape01.vex
+349                               42512     Data\Billboards\Adverts\eddie_staten.vex
+350                               68784     Data\Billboards\Adverts\downloaded2.vex
+351                               69168     Data\Billboards\Adverts\downloaded.vex
+352                               38128     Data\Billboards\Adverts\eddie_ubermall.vex
+353                               46832     Data\Billboards\Adverts\eddie_coffeeshop.vex
+354                               24208     Data\Billboards\Adverts\advert_fx300.vex
+355                               57536     Data\Billboards\Adverts\advert_001.vex
+356                               37952     Data\Billboards\Adverts\advert_006.vex
+357                               35712     Data\Billboards\Adverts\advert_008.vex
+358                               34976     Data\Billboards\Adverts\advert_012.vex
+359                               26256     Data\Billboards\Adverts\advert_014.vex
+360                               20800     Data\Billboards\Adverts\advert_013.vex
+361                               51104     Data\Billboards\Adverts\advert_002.vex
+362                               46480     Data\Billboards\Adverts\advert_003.vex
+363                               63136     Data\Billboards\Adverts\advert_009.vex
+364                               32560     Data\Billboards\Adverts\advert_007.vex
+365                               27616     Data\Billboards\Adverts\advert_005.vex
+366                               38864     Data\Billboards\Adverts\advert_015.vex
+367                               43680     Data\Billboards\Adverts\advert_010.vex
+368                               61024     Data\Billboards\Adverts\advert_004.vex
+369                               36592     Data\Billboards\Adverts\advert_011.vex
+370                               20352     Data\Billboards\2DVexWindow\Qirex\Q.vex
+371                               14112     Data\Billboards\2DVexWindow\Assegai\gold.vex
+372                               14112     Data\Billboards\2DVexWindow\Assegai\hope.vex
+373                               48608     Data\Billboards\2DVexWindow\Agsystems1\people.vex
+374                               41136     Data\Billboards\2DVexWindow\Triakis\danger.vex
+375                               10864     Data\Billboards\2DVexWindow\Triakis\hardcore.vex
+376                               27264     Data\Billboards\3DVexWindow\Assegai\logo02.vex
+377                               17776     Data\Billboards\3DVexWindow\Assegai\logo01.vex
+378                               33728     Data\Billboards\3DVexWindow\Harimau\logo2.vex
+379                               25328     Data\Billboards\3DVexWindow\Harimau\logo.vex
+380                               15232     Data\Billboards\3DVexWindow\Agsystems2\mankind.vex
+381                               21648     Data\Billboards\3DVexWindow\Agsystems2\logo.vex
+382                               49712     Data\Billboards\3DVexWindow\Piranha\blinds.vex
+383                               57296     Data\Billboards\3DVexWindow\Piranha\3DPiranaha.vex
+384                               35616     Data\Billboards\3DVexWindow\Feisar\coin.vex
+385                               42416     Data\Billboards\3DVexWindow\Feisar\logo.vex
+386                               35440     Data\Billboards\3DVexWindow\Auricom\logo.vex
+387                               39472     Data\Billboards\3DVexWindow\Auricom\flag.vex
+388                               44160     Data\Billboards\3DVexWindow\Qirex\purple.vex
+389                               60400     Data\Billboards\3DVexWindow\Qirex\logo.vex
+390                               22384     Data\Billboards\3DVexWindow\Triakis\mega.vex
+419                               72129     Data\Plugins\PI011\Definition.xml
+420                               73867     Data\Plugins\PI010\Definition.xml
+421                               71972     Data\Plugins\PI009\Definition.xml
+422                               71310     Data\Plugins\PI008\Definition.xml
+607                               21200     Data\Zone\04_Zone\envsyncopia.bnk
+608                               163       Data\Zone\04_Zone\TrackStartup.xml
+609                               3651008   Data\Zone\04_Zone\track.vex
+610                               259       Data\Zone\04_Zone\stats.xml
+611                               4359      Data\Zone\04_Zone\screen_z.xml
+615                               25264     Data\Zone\03_Zone\envcoridon.bnk
+616                               162       Data\Zone\03_Zone\TrackStartup.xml
+617                               3965104   Data\Zone\03_Zone\track.vex
+618                               259       Data\Zone\03_Zone\stats.xml
+619                               4351      Data\Zone\03_Zone\screen_z.xml
+623                               21600     Data\Zone\02_Zone\envmallavol.bnk
+624                               163       Data\Zone\02_Zone\TrackStartup.xml
+625                               259       Data\Zone\02_Zone\stats.xml
+626                               4244      Data\Zone\02_Zone\screen_z.xml
+627                               4340528   Data\Zone\02_Zone\track.vex
+631                               21136     Data\Zone\01_Zone\envprotozo.bnk
+632                               162       Data\Zone\01_Zone\TrackStartup.xml
+633                               3150976   Data\Zone\01_Zone\track.vex
+634                               259       Data\Zone\01_Zone\stats.xml
+635                               4254      Data\Zone\01_Zone\screen_z.xml
+761                               213008    Data\Environments\12_Sol_2\envsol.bnk
+762                               655       Data\Environments\12_Sol_2\TrackStartup.xml
+763                               3751104   Data\Environments\12_Sol_2\track.vex
+771                               384776    Data\Environments\10_Sebenco_Climb\envsebencoclimb.bnk
+772                               5339616   Data\Environments\10_Sebenco_Climb\track.vex
+773                               834       Data\Environments\10_Sebenco_Climb\TrackStartup.xml
+781                               241160    Data\Environments\09_Citta_Nuova_V\envcittanuova.bnk
+782                               665       Data\Environments\09_Citta_Nuova_V\TrackStartup.xml
+783                               6064016   Data\Environments\09_Citta_Nuova_V\track.vex
+791                               241176    Data\Environments\08_Sinucit\envsinucit.bnk
+792                               862       Data\Environments\08_Sinucit\TrackStartup.xml
+793                               6443696   Data\Environments\08_Sinucit\track.vex
+801                               398784    Data\Environments\07_Blue_Ridge\envblueridge.bnk
+802                               466       Data\Environments\07_Blue_Ridge\TrackStartup.xml
+803                               5851504   Data\Environments\07_Blue_Ridge\track.vex
+811                               260792    Data\Environments\04_Chenghou_Project\envchenghou.bnk
+812                               669       Data\Environments\04_Chenghou_Project\TrackStartup.xml
+813                               5184624   Data\Environments\04_Chenghou_Project\track.vex
+821                               337752    Data\Environments\03_Modesto_Heights\envmodesto.bnk
+822                               674       Data\Environments\03_Modesto_Heights\TrackStartup.xml
+823                               5935136   Data\Environments\03_Modesto_Heights\track.vex
+831                               420600    Data\Environments\01_Vineta_K\envvinetta.bnk
+832                               624       Data\Environments\01_Vineta_K\TrackStartup.xml
+833                               5609984   Data\Environments\01_Vineta_K\track.vex
 ```
 
 ## FE.wad - *2 699 904* bytes - *158* files
