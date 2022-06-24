@@ -21,8 +21,6 @@ To edit the track and artist names shown in-game, the file `Definition.xml` in `
 The game stores the playlist in the savedata, adding / editing any PI_Music name will add new data in the save file. This is unsafe for the savedata.  
 To work around this issue, we can simply hide the track info names in-game using a modified `Data/Plugins/PI001/GUI/InGame_Definition.xml`
 
-The custom music texture is from WipEout Pulse, used for the custom tracks. It is still not possible to edit / create a .mip texture.
-
 To create a correct frontend music, the loop option / number of samples from the beginning for the loop **Start** and **End** points must be specified.  
 The audio editor and recording application software _Audacity_ can be used to determine the number of samples to use for the Start / End loop points.  
 S and E must satisfy under condition: **0 <= S < S + 6143 <= E < number of samples in source file**  
