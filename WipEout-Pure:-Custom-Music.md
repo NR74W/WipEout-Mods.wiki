@@ -3,7 +3,7 @@ The music playlist of WipEout Pure can be replaced with ease.
 WipEout Pulse can also be modded, but since this game supports custom music it is not necessary. The MP3 playback issue on PPSSPP was fixed in v1.12.3-805.
 
 ## Information
-**WipEout Pure** and **WipEout Pulse** uses the **Atrac3+ 128kbps / 44.1KHz** format for the music tracks. at3tool can encode `WAV > AT3`, and decode `AT3 > WAV`
+**WipEout Pure** and **WipEout Pulse** uses the **Atrac3+ 96kbps / 44.1KHz** format for the music tracks. at3tool can encode `WAV > AT3`, and decode `AT3 > WAV`
 
 All game files are stored in WipEout .wad archives.  
 The game tries to find files on the UMD if they don't exist in `FE.wad` and `FEData.wad`. `Data.wad` contains everything, the other two are much smaller and only contains the essential files for the frontend. Only `Data.wad` is necessary.  
