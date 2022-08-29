@@ -9,7 +9,7 @@ All game files are stored in WipEout .wad archives.
 The game tries to find files on the UMD if they don't exist in `FE.wad` and `FEData.wad`. `Data.wad` contains everything, the other two are much smaller and only contains the essential files for the frontend. Only `Data.wad` is necessary.  
 Removing `FE.wad` and `FEData.wad` will make modding much easier.
 
-**WipEout Pure** has `19` music tracks. Using the **WipEout Pure: Special Edition** mod, there are `56` in total.  
+**WipEout Pure** has `19` music tracks. Using the **WipEout Pure: Special Edition** mod, there are `54` in total.  
 Each track can be replaced with a custom one, the frontend music can also be replaced.  
 The 19 music track folders are sorted alphabetically in the playlist, except for Naks Acid (it is the last track).
 
@@ -24,7 +24,7 @@ To work around this issue, we can simply hide the track info names in-game using
 To create a correct frontend music, the loop option / number of samples from the beginning for the loop **Start** and **End** points must be specified.  
 The audio editor and recording application software _Audacity_ can be used to determine the number of samples to use for the Start / End loop points.  
 S and E must satisfy under condition: **0 <= S < S + 6143 <= E < number of samples in source file**  
-Command: `at3tool.exe -e -br 128 -loop S E "input.wav" "output.at3"`
+Command: `at3tool.exe -e -br 96 -loop S E "input.wav" "output.at3"`
 
 Two programs and an archive are required:
 - To extract / rebuild the .iso: **UMDGen** - http://www.romhacking.net/utilities/1218/
